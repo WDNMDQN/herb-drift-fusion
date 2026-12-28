@@ -1,0 +1,10 @@
+/data/
+/features/
+/submission*.csv
+/validation*.csv
+/.venv/
+/__pycache__/
+*.pyc
+*.pdf
+*.docx
+*.png
